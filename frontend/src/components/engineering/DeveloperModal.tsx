@@ -80,7 +80,7 @@ export default function DeveloperModal({ isOpen, onClose, onSaved, developer }: 
                 defaultValue={developer?.email}
                 required 
                 className="w-full bg-[#1A1A1A] border border-white/10 p-3 text-white focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-all"
-                placeholder="dev@logikamobile.com"
+                placeholder="dev@logikamobile.com.mx"
               />
             </div>
 
